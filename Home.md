@@ -1,11 +1,11 @@
->>> mio.start()
+````>>> mio.start()``
 
 	   |   |
 	 ---------
 	   |   |
 	 ---------
 	   |   |
-Do you require the first move? (y/n): n
+Do you require the first move? (y/n): n``
 
 	 0.062486504301285634 | 0.06395588233874772 | 0.048361084404590304
 	 ---------------
